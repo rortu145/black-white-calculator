@@ -1,2 +1,3 @@
-# black-white-calculator
-Free static black-white 4:3 calculator compatible with old browsers
+# 黑白简易计算器
+
+4:3 全屏、黑白两色、兼容 2010 年前后浏览器的静态 HTML 计算器。
